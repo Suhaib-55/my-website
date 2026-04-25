@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Suhaib Al-Zahrani — Flutter application developer. REST APIs, Firebase, Supabase, PostgreSQL, and mobile projects.">
+    <meta name="keywords" content="Suhaib Al-Zahrani, Flutter Developer, REST API, Supabase, Firebase, PostgreSQL, mobile app developer, job search">
+
+    <!--==================== UNICONS ====================-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css" />
+
+    <!--==================== SWIPER CSS ====================-->
+    <link rel="stylesheet" href="/assets/css/swiper-bundle.min.css" />
+
+    <!--==================== CSS ====================-->
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <title>Suhaib Al Zahrani</title>
+
+    <!--==================== Favicon ====================-->
+    <link rel="shortcut icon" href="/assets/img/favicon_edited.png" type="image/png">
+
+    <!--==================== Animate on scroll CDN ====================-->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+</head>
+
+<body>
+    
+    <!--==================== HEADER ====================-->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Suhaib</a>
+
+            <div data-aos="fade-in" class="nav__menu" id="nav-menu">
+                <ul class="nav__list grid">
+                    <li class="nav__items">
+                        <a href="#home" class="nav__link active-link">
+                            <i class="uil uil-estate nav__icon"></i> Home
+                        </a>
+                    </li>
+
+                    <li class="nav__items">
+                        <a href="#about" class="nav__link ">
+                            <i class="uil uil-user nav__icon"></i> About
+                        </a>
+                    </li>
+
+                    <li class="nav__items">
+                        <a href="#skills" class="nav__link ">
+                            <i class="uil uil-file nav__icon"></i> Skills
+                        </a>
+                    </li>
+
+                    <li class="nav__items">
+                        <a href="#projects" class="nav__link ">
+                            <i class="uil uil-mobile-android nav__icon"></i> Projects
+                        </a>
+                    </li>
+
+                    <li class="nav__items">
+                        <a href="#contact" class="nav__link ">
+                            <i class="uil uil-message nav__icon"></i> Contact me
+                        </a>
+                    </li>
+                </ul>
+                <i class="uil uil-times nav__close" id="nav-close"></i>
+            </div>
+
+            <div class="nav__btns">
+                <!--Theme Change button-->
+                <i class="uil uil-moon change-theme" id="theme-button"></i>
+
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="uil uil-apps"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+        <!--==================== HOME ====================-->
+        <section class="home section" id="home">
+            <div data-aos="fade-left" class="home__container container grid">
+                <div class="home__content grid">
+                    <div class="home__social">
+                        <a href="https://www.instagram.com/szzvx/"
+                            target="_blank" rel="noopener noreferrer" class="home__social-icon" aria-label="Instagram">
+                            <i class="uil uil-instagram"></i>
+                        </a>
+                        <a href="https://github.com/Suhaib-55" target="_blank" rel="noopener noreferrer" class="home__social-icon" aria-label="GitHub">
+                            <i class="uil uil-github-alt"></i>
+                        </a>
+                        <a href="https://x.com/szszwx" target="_blank" rel="noopener noreferrer" class="home__social-icon" aria-label="X">
+                            <span class="icon-x" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span>
+                        </a>
+                    </div>
+
+                    <div data-aos="fade-right" class="home__img">
+                        <div class="home__profile-card">
+                            <img src="assets/img/pop.jpeg" alt="Suhaib Al-Zahrani profile photo" class="home__profile-img" />
+                        </div>
+                    </div>
+
+                    <div class="home__data">
+                        <h1 class="home_title">Hi!<span class="wave">👋</span>, I'm Suhaib Al-Zahrani</h1>
+                        <h3 class="home__subtitle">
+                            and I'm <span class="auto-input"></span>
+                        </h3>
+                        <p class="home__description">
+                            Flutter application developer. Explore my projects and skills, and get in touch if you have a role or collaboration that fits mobile development.
+                        </p>
+                        <a href="#contact" class="button button--flex">
+                            Get in touch <i class="uil uil-message button__icon"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="home__scroll">
+                    <a href="#about" class="home__scroll-button button--flex">
+                        <i class="uil uil-mouse-alt home__scroll-mouse"></i>
+                        <span class="home__scroll-name"> Scroll down</span>
+                        <i class="uil uil-arrow-down home__scroll-arrow"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!--==================== ABOUT ====================-->
+        <section class="about section" id="about">
+            <h2 class="section__title">About Me</h2>
+            <span class="section__subtitle">Who I Am &amp; What I Build</span>
+
+            <div data-aos="fade-left" class="about__container container grid">
+                <div class="about__img-wrap">
+                    <img src="assets/img/about.jpg" alt="Suhaib Al-Zahrani portrait" class="about__img" />
+                </div>
+
+                <div class="about__data">
+                    <div class="about__intro">
+                        <p class="about__eyebrow">Flutter Developer</p>
+                        <h3 class="about__headline">I build modern mobile apps that feel fast, clean, and reliable.</h3>
+                        <p class="about__description">
+                            I'm Suhaib Al-Zahrani. I build polished Flutter apps with strong architecture and clean code, integrating <strong>REST APIs</strong>, <strong>Firebase</strong>, <strong>Supabase</strong>, and <strong>PostgreSQL</strong>.
+                        </p>
+                    </div>
+
+                    <div class="about_info">
+                        <div class="about__stat">
+                            <span class="about__info-title">02+</span>
+                            <span class="about__info-name">Years experience</span>
+                        </div>
+                        <div class="about__stat">
+                            <span class="about__info-title">4</span>
+                            <span class="about__info-name">Featured projects</span>
+                        </div>
+                        <div class="about__stat">
+                            <span class="about__info-title">Open</span>
+                            <span class="about__info-name">For new roles</span>
+                        </div>
+                    </div>
+
+                    <div class="about__buttons">
+                        <a download="" href="assets/pdf/mrinmoy-cv.pdf" class="button button--flex">
+                            Download CV <i class="uil uil-download-alt button__icon"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--==================== SKILLS ====================-->
+        <section class="skills section" id="skills">
+            <h2 class="section__title">Skills</h2>
+            <span class="section__subtitle">Frontend &amp; backend — Flutter, Provider, BLoC, MVVM, REST APIs, Firebase, Supabase, PostgreSQL</span>
+
+            <div data-aos="fade-up" class="skills__container container grid">
+                <div>
+                    <!--==================== SKILL 1 — Frontend / Flutter ====================-->
+                    <div class="skills__content skills__close">
+                        <div class="skills__header">
+                            <i class="uil uil-mobile-android skills__icon"></i>
+
+                            <div>
+                                <h1 class="skills__title">Frontend</h1>
+                                <span class="skills__subtitle">Flutter &amp; Dart · Provider, BLoC &amp; MVVM</span>
+                            </div>
+
+                            <i class="uil uil-angle-down skills__arrow"></i>
+                        </div>
+
+                        <div class="skills__list grid">
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="uil uil-mobile-android skills__logo-icon" aria-hidden="true"></i> Flutter</h3>
+                                    <span class="skills__number">90%</span>
+                                </div>
+                                <div class="skills__bar">
+                                    <span class="skills__percentage skills__flutter"></span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="uil uil-layer-group skills__logo-icon" aria-hidden="true"></i> Provider</h3>
+                                    <span class="skills__number">82%</span>
+                                </div>
+                                <div class="skills__bar">
+                                    <span class="skills__percentage skills__provider"></span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="uil uil-exchange skills__logo-icon" aria-hidden="true"></i> BLoC</h3>
+                                    <span class="skills__number">80%</span>
+                                </div>
+                                <div class="skills__bar">
+                                    <span class="skills__percentage skills__bloc"></span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="uil uil-sitemap skills__logo-icon" aria-hidden="true"></i> MVVM</h3>
+                                    <span class="skills__number">78%</span>
+                                </div>
+                                <div class="skills__bar">
+                                    <span class="skills__percentage skills__mvvm"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <!--==================== SKILL 2 — Backend & data ====================-->
+                    <div class="skills__content skills__close">
+                        <div class="skills__header">
+                            <i class="uil uil-server-network skills__icon"></i>
+
+                            <div>
+                                <h1 class="skills__title">Backend</h1>
+                                <span class="skills__subtitle">REST APIs · Firebase · Supabase · PostgreSQL</span>
+                            </div>
+
+                            <i class="uil uil-angle-down skills__arrow"></i>
+                        </div>
+
+                        <div class="skills__list grid">
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="uil uil-fire skills__logo-icon" aria-hidden="true"></i> Firebase</h3>
+                                    <span class="skills__number">85%</span>
+                                </div>
+                                <div class="skills__bar">
+                                    <span class="skills__percentage skills__firebase"></span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="uil uil-database skills__logo-icon" aria-hidden="true"></i> Supabase</h3>
+                                    <span class="skills__number">80%</span>
+                                </div>
+                                <div class="skills__bar">
+                                    <span class="skills__percentage skills__supabase"></span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="uil uil-link skills__logo-icon" aria-hidden="true"></i> REST API</h3>
+                                    <span class="skills__number">78%</span>
+                                </div>
+                                <div class="skills__bar">
+                                    <span class="skills__percentage skills__restapi"></span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="uil uil-server skills__logo-icon" aria-hidden="true"></i> PostgreSQL</h3>
+                                    <span class="skills__number">75%</span>
+                                </div>
+                                <div class="skills__bar">
+                                    <span class="skills__percentage skills__postgres"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!--==================== PROJECTS ====================-->
+        <section class="projects section" id="projects">
+            <h2 class="section__title">Projects</h2>
+            <span class="section__subtitle">Personal builds — open a card for the full story &amp; screenshots</span>
+
+            <div data-aos="fade-up" class="projects__container container grid">
+                <article class="projects__card">
+                    <div class="projects__card-visual" aria-hidden="true">
+                        <i class="uil uil-comments projects__card-icon"></i>
+                    </div>
+                    <div class="projects__card-body">
+                        <h3 class="projects__title">Real-Time Chat</h3>
+                        <div class="projects__tags">
+                            <span class="projects__tag">Flutter</span>
+                            <span class="projects__tag">Firebase</span>
+                        </div>
+                        <p class="projects__excerpt">Cross-platform chat with Firestore sync, Firebase Auth, and stream-driven UI.</p>
+                        <div class="projects__actions">
+                            <button type="button" class="button button--flex button--small projects__details-btn">
+                                Details <i class="uil uil-notes button__icon"></i>
+                            </button>
+                            <a href="https://github.com/Suhaib-55/chat-app" target="_blank" rel="noopener noreferrer"
+                                class="button button--flex button--small projects__button projects__button--ghost">
+                                GitHub <i class="uil uil-github-alt button__icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projects__card">
+                    <div class="projects__card-visual" aria-hidden="true">
+                        <i class="uil uil-cloud-sun projects__card-icon"></i>
+                    </div>
+                    <div class="projects__card-body">
+                        <h3 class="projects__title">Weather Forecast</h3>
+                        <div class="projects__tags">
+                            <span class="projects__tag">Flutter</span>
+                            <span class="projects__tag">REST API</span>
+                        </div>
+                        <p class="projects__excerpt">Live weather from OpenWeatherMap with JSON handling and Geolocator-based updates.</p>
+                        <div class="projects__actions">
+                            <button type="button" class="button button--flex button--small projects__details-btn">
+                                Details <i class="uil uil-notes button__icon"></i>
+                            </button>
+                            <a href="https://github.com/Suhaib-55/weather-app" target="_blank" rel="noopener noreferrer"
+                                class="button button--flex button--small projects__button projects__button--ghost">
+                                GitHub <i class="uil uil-github-alt button__icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projects__card">
+                    <div class="projects__card-visual" aria-hidden="true">
+                        <i class="uil uil-shopping-bag projects__card-icon"></i>
+                    </div>
+                    <div class="projects__card-body">
+                        <h3 class="projects__title">Food Delivery</h3>
+                        <div class="projects__tags">
+                            <span class="projects__tag">Flutter</span>
+                            <span class="projects__tag">Firebase</span>
+                        </div>
+                        <p class="projects__excerpt">Auth, real-time orders, cart &amp; payments, dispatch workflow, and courier tracking.</p>
+                        <div class="projects__actions">
+                            <button type="button" class="button button--flex button--small projects__details-btn">
+                                Details <i class="uil uil-notes button__icon"></i>
+                            </button>
+                            <a href="https://github.com/Suhaib-55" target="_blank" rel="noopener noreferrer"
+                                class="button button--flex button--small projects__button projects__button--ghost">
+                                GitHub <i class="uil uil-github-alt button__icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projects__card">
+                    <div class="projects__card-visual" aria-hidden="true">
+                        <i class="uil uil-wallet projects__card-icon"></i>
+                    </div>
+                    <div class="projects__card-body">
+                        <h3 class="projects__title">Personal Finance Manager</h3>
+                        <div class="projects__tags">
+                            <span class="projects__tag">Flutter</span>
+                            <span class="projects__tag">Analytics</span>
+                        </div>
+                        <p class="projects__excerpt">Track income and expenses, monitor analytics, and manage daily transactions through a clean dashboard.</p>
+                        <div class="projects__actions">
+                            <button type="button" class="button button--flex button--small projects__details-btn">
+                                Details <i class="uil uil-notes button__icon"></i>
+                            </button>
+                            <a href="https://github.com/Suhaib-55/Personal-Finance-Manager-App" target="_blank" rel="noopener noreferrer"
+                                class="button button--flex button--small projects__button projects__button--ghost">
+                                GitHub <i class="uil uil-github-alt button__icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Project detail modals (order matches Details buttons) -->
+            <div class="projects__modal">
+                <div class="projects__modal-content" role="dialog" aria-modal="true" aria-labelledby="projects-modal-title-1">
+                    <button type="button" class="projects__modal-close" aria-label="Close">
+                        <i class="uil uil-times"></i>
+                    </button>
+                    <h3 class="projects__modal-title" id="projects-modal-title-1">Real-Time Chat Application</h3>
+                    <p class="projects__modal-stack">Flutter · Firebase (Firestore &amp; Auth)</p>
+                    <div class="projects__carousel">
+                        <div class="projects__modal-gallery projects__modal-gallery--food" aria-label="Chat app flow screenshots">
+                            <figure class="projects__shot">
+                                <img src="assets/img/projects/chat/screen-1.png" alt="Chat app login screen">
+                                <figcaption>1) Login screen</figcaption>
+                            </figure>
+                            <figure class="projects__shot">
+                                <img src="assets/img/projects/chat/screen-2.png" alt="Chat app community feed and posting box">
+                                <figcaption>2) Community feed</figcaption>
+                            </figure>
+                            <figure class="projects__shot">
+                                <img src="assets/img/projects/chat/screen-5.png" alt="Chat app side menu">
+                                <figcaption>3) Navigation drawer</figcaption>
+                            </figure>
+                            <figure class="projects__shot">
+                                <img src="assets/img/projects/chat/screen-4.png" alt="Chat app users list with search">
+                                <figcaption>4) Users list and search</figcaption>
+                            </figure>
+                            <figure class="projects__shot">
+                                <img src="assets/img/projects/chat/screen-6.png" alt="Chat app direct conversation screen">
+                                <figcaption>5) Direct chat</figcaption>
+                            </figure>
+                            <figure class="projects__shot">
+                                <img src="assets/img/projects/chat/screen-3.png" alt="Chat app profile screen">
+                                <figcaption>6) User profile</figcaption>
+                            </figure>
+                        </div>
+                        <button type="button" class="projects__gallery-nav projects__gallery-prev" aria-label="Previous screenshot">
+                            <i class="uil uil-angle-left-b"></i>
+                        </button>
+                        <button type="button" class="projects__gallery-next" aria-label="Next screenshot">
+                            <i class="uil uil-angle-right-b"></i>
+                        </button>
+                    </div>
+                    <div class="projects__gallery-dots" aria-hidden="true"></div>
+                    <ul class="projects__modal-list">
+                        <li>Engineered a cross-platform messaging app utilizing Firebase Cloud Firestore for instantaneous message delivery and synchronization.</li>
+                        <li>Implemented secure user authentication and personalized profiles using Firebase Auth.</li>
+                        <li>Optimized data usage and performance by implementing efficient stream-based UI updates and media attachment handling.</li>
+                    </ul>
+                    <a href="https://github.com/Suhaib-55/chat-app" target="_blank" rel="noopener noreferrer" class="button button--flex button--small">
+                        View on GitHub <i class="uil uil-github-alt button__icon"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="projects__modal">
+                <div class="projects__modal-content" role="dialog" aria-modal="true" aria-labelledby="projects-modal-title-2">
+                    <button type="button" class="projects__modal-close" aria-label="Close">
+                        <i class="uil uil-times"></i>
+                    </button>
+                    <h3 class="projects__modal-title" id="projects-modal-title-2">Dynamic Weather Forecast App</h3>
+                    <p class="projects__modal-stack">Flutter · REST API (OpenWeatherMap) · Geolocator</p>
+                    <div class="projects__modal-gallery" aria-label="App screenshots">
+                        <figure class="projects__shot">
+                            <img src="assets/img/projects/weather/screen-1.png" alt="Weather app screen showing Paris forecast">
+                            <figcaption>1) Clean city forecast with current temperature and real-time conditions</figcaption>
+                        </figure>
+                        <figure class="projects__shot">
+                            <img src="assets/img/projects/weather/screen-2.png" alt="Weather app screen showing Riyadh forecast">
+                            <figcaption>2) Dynamic weather updates for Riyadh with a polished and readable interface</figcaption>
+                        </figure>
+                        <figure class="projects__shot">
+                            <img src="assets/img/projects/weather/screen-3.png" alt="Weather app screen showing London forecast">
+                            <figcaption>3) Multi-city support with localized details for better daily planning</figcaption>
+                        </figure>
+                    </div>
+                    <ul class="projects__modal-list">
+                        <li>Developed a responsive weather application that fetches live meteorological data from a RESTful API (OpenWeatherMap).</li>
+                        <li>Integrated JSON parsing and error handling to provide accurate current conditions and multi-day forecasts.</li>
+                        <li>Implemented location-based services using the Geolocator package to automatically detect and display local weather updates.</li>
+                    </ul>
+                    <a href="https://github.com/Suhaib-55/weather-app" target="_blank" rel="noopener noreferrer" class="button button--flex button--small">
+                        View on GitHub <i class="uil uil-github-alt button__icon"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="projects__modal">
+                <div class="projects__modal-content" role="dialog" aria-modal="true" aria-labelledby="projects-modal-title-3">
+                    <button type="button" class="projects__modal-close" aria-label="Close">
+                        <i class="uil uil-times"></i>
+                    </button>
+                    <h3 class="projects__modal-title" id="projects-modal-title-3">Food Delivery Application</h3>
+                    <p class="projects__modal-stack">Flutter · Firebase</p>
+                    <div class="projects__carousel">
+                        <div class="projects__modal-gallery projects__modal-gallery--food" aria-label="Food delivery app flow screenshots">
+                            <figure class="projects__shot">
+                                <img src="assets/img/projects/food-delivery/screen-3.png" alt="Food delivery app sign in screen">
+                                <figcaption>1) Sign in</figcaption>
+                            </figure>
+                            <figure class="projects__shot">
+                                <img src="assets/img/projects/food-delivery/screen-6.png" alt="Food delivery app home screen">
+                                <figcaption>2) Home</figcaption>
+                            </figure>
+                            <figure class="projects__shot">
+                                <img src="assets/img/projects/food-delivery/screen-7.png" alt="Food delivery app side menu screen">
+                                <figcaption>3) Side menu</figcaption>
+                            </figure>
+                            <figure class="projects__shot">
+                                <img src="assets/img/projects/food-delivery/screen-2.png" alt="Food delivery app dish selection with add-ons and notes">
+                                <figcaption>4) Dish + sauces + notes</figcaption>
+                            </figure>
+                            <figure class="projects__shot">
+                                <img src="assets/img/projects/food-delivery/screen-1.png" alt="Food delivery app cart screen">
+                                <figcaption>5) Cart</figcaption>
+                            </figure>
+                            <figure class="projects__shot">
+                                <img src="assets/img/projects/food-delivery/screen-4.png" alt="Food delivery app card payment screen">
+                                <figcaption>6) Card details</figcaption>
+                            </figure>
+                            <figure class="projects__shot">
+                                <img src="assets/img/projects/food-delivery/screen-5.png" alt="Food delivery app driver information and tracking screen">
+                                <figcaption>7) Driver info</figcaption>
+                            </figure>
+                        </div>
+                        <button type="button" class="projects__gallery-nav projects__gallery-prev" aria-label="Previous screenshot">
+                            <i class="uil uil-angle-left-b"></i>
+                        </button>
+                        <button type="button" class="projects__gallery-next" aria-label="Next screenshot">
+                            <i class="uil uil-angle-right-b"></i>
+                        </button>
+                    </div>
+                    <div class="projects__gallery-dots" aria-hidden="true"></div>
+                    <ul class="projects__modal-list">
+                        <li>Built a full-stack food delivery app with secure sign-in, responsive UI flows, and real-time order updates.</li>
+                        <li>Implemented the end-to-end checkout experience, including cart management, add-ons, and card payment input.</li>
+                        <li>Added live order tracking with delivery status updates and driver details for a complete post-purchase experience.</li>
+                    </ul>
+                    <a href="https://github.com/Suhaib-55/Food-Delivery-App" target="_blank" rel="noopener noreferrer" class="button button--flex button--small">
+                        View on GitHub <i class="uil uil-github-alt button__icon"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="projects__modal">
+                <div class="projects__modal-content" role="dialog" aria-modal="true" aria-labelledby="projects-modal-title-4">
+                    <button type="button" class="projects__modal-close" aria-label="Close">
+                        <i class="uil uil-times"></i>
+                    </button>
+                    <h3 class="projects__modal-title" id="projects-modal-title-4">Personal Finance Manager App</h3>
+                    <p class="projects__modal-stack">Flutter · Local Data · Charts &amp; Analytics</p>
+                    <div class="projects__modal-gallery" aria-label="App screenshots">
+                        <figure class="projects__shot">
+                            <img src="assets/img/projects/finance/screen-3.png" alt="Finance app wallet overview and recent transactions">
+                            <figcaption>1) Wallet overview and recent transactions list</figcaption>
+                        </figure>
+                        <figure class="projects__shot">
+                            <img src="assets/img/projects/finance/screen-1.png" alt="Finance app add transaction screen">
+                            <figcaption>2) Add new income or expense transaction</figcaption>
+                        </figure>
+                        <figure class="projects__shot">
+                            <img src="assets/img/projects/finance/screen-2.png" alt="Finance app analytics and monthly cashflow chart">
+                            <figcaption>3) Analytics dashboard with monthly cashflow</figcaption>
+                        </figure>
+                    </div>
+                    <ul class="projects__modal-list">
+                        <li>Built a personal finance app that records daily income and expenses with fast, user-friendly transaction flows.</li>
+                        <li>Implemented a clear analytics section showing cashflow and top spending categories to support better money decisions.</li>
+                        <li>Designed a modern wallet dashboard to present totals, transaction history, and quick actions in one place.</li>
+                    </ul>
+                    <a href="https://github.com/Suhaib-55/Personal-Finance-Manager-App" target="_blank" rel="noopener noreferrer" class="button button--flex button--small">
+                        View on GitHub <i class="uil uil-github-alt button__icon"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!--==================== Certificates ====================-->
+        <section class="certificate section">
+            <h2 class="section__title">My Certificates</h2>
+            <span class="section__subtitle">Diploma &amp; Flutter training</span>
+            <span class="section__subtitle">Scroll or slide here to see next >>></span>
+
+            <div data-aos="fade-up" class="certificate__swiper portfolio__container container swiper-container">
+                <div class="swiper-wrapper">
+                    <!--==================== Certificate 1 — Diploma ====================-->
+                    <div class="portfolio__content grid swiper-slide">
+                        <div class="portfolio__img portfolio__img--placeholder" role="img" aria-label="Diploma in computer programming">
+                            <i class="uil uil-graduation-cap"></i>
+                        </div>
+
+                        <div class="portfolio__data">
+                            <p>Diploma — Computer Programming</p>
+                            <p class="portfolio__cert-note">Computer software programming diploma</p>
+                            <a href="assets/pdf/diploma-computer-programming.pdf"
+                                target="_blank" rel="noopener noreferrer"
+                                class="button button--flex button--small portfolio_-button">
+                                Preview
+                                <i class="uil uil-arrow-right button__icon"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!--==================== Certificate 2 — Udemy Flutter MVVM ====================-->
+                    <div class="portfolio__content grid swiper-slide">
+                        <div class="portfolio__img portfolio__img--placeholder" role="img" aria-label="Udemy certificate Flutter Advanced Clean Architecture and MVVM in Arabic">
+                            <i class="uil uil-mobile-android"></i>
+                        </div>
+
+                        <div class="portfolio__data">
+                            <p>Flutter Advanced · MVVM (Udemy)</p>
+                            <p class="portfolio__cert-note">Clean Architecture &amp; MVVM in Arabic — verified on Udemy</p>
+                            <a href="https://ude.my/UC-f4226f3d-3911-4249-a77f-153576b4eaac"
+                                target="_blank" rel="noopener noreferrer"
+                                class="button button--flex button--small portfolio_-button">
+                                Preview
+                                <i class="uil uil-arrow-right button__icon"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-button-next">
+                    <i class="uil uil-angle-right-b swiper-portfolio-icon"></i>
+                </div>
+                <div class="swiper-button-prev">
+                    <i class="uil uil-angle-left-b swiper-portfolio-icon"></i>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+
+        <!--==================== PROJECT IN MIND ====================-->
+        <section class="project section">
+            <div data-aos="fade-in" class="project__bg">
+                <div class="project__container container grid">
+                    <div class="project__data">
+                        <h2 class="project__title">Hiring or want to know more?</h2>
+                        <p class="project__description">I'm open to Flutter roles and happy to explain my experience and projects in more detail.</p>
+                        <a href="#contact" class="button button--flex button--white">
+                            Contact Me
+                            <i class="uil uil-message project__icon button__icon"></i>
+                        </a>
+                    </div>
+
+                    <img src="/assets/img/project.png" alt="" class="project__img">
+                </div>
+            </div>
+        </section>
+
+        <!--==================== CONTACT ME ====================-->
+        <section class="contact section" id="contact">
+            <h2 class="section__title">Contact Me</h2>
+            <span class="section__subtitle">Hiring, referrals, or questions about my work</span>
+
+            <div data-aos="fade-in" class="contact__container container grid">
+                <div>
+                    <div class="contact__information">
+                        <i class="uil uil-envelope contact__icon"></i>
+                        <div>
+                            <h3 class="contact__title">Email</h3>
+                            <span class="contact__subtitle"><a href="mailto:suhaib5441@gmail.com">suhaib5441@gmail.com</a></span>
+                        </div>
+                    </div>
+                    <div class="contact__information">
+                        <i class="uil uil-phone contact__icon"></i>
+                        <div>
+                            <h3 class="contact__title">Phone</h3>
+                            <span class="contact__subtitle"><a href="tel:+966543530580">054&nbsp;353&nbsp;0580</a> <span class="contact__hint">(Saudi Arabia +966)</span></span>
+                        </div>
+                    </div>
+                    <div class="contact__information">
+                        <i class="uil uil-github-alt contact__icon"></i>
+                        <div>
+                            <h3 class="contact__title">GitHub</h3>
+                            <span class="contact__subtitle"><a href="https://github.com/Suhaib-55" target="_blank" rel="noopener noreferrer">github.com/Suhaib-55</a></span>
+                        </div>
+                    </div>
+                    <div class="contact__information">
+                        <span class="contact__icon contact__icon-x" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span>
+                        <div>
+                            <h3 class="contact__title">X</h3>
+                            <span class="contact__subtitle"><a href="https://x.com/szszwx" target="_blank" rel="noopener noreferrer">x.com/szszwx</a></span>
+                        </div>
+                    </div>
+                    <div class="contact__information">
+                        <i class="uil uil-instagram contact__icon"></i>
+                        <div>
+                            <h3 class="contact__title">Instagram</h3>
+                            <span class="contact__subtitle"><a href="https://www.instagram.com/szzvx/" target="_blank" rel="noopener noreferrer">instagram.com/szzvx</a></span>
+                        </div>
+                    </div>
+                </div>
+
+                <form action="https://formsubmit.co/suhaib5441@gmail.com" method="POST"
+                    class="contact__form grid">
+                    <div class="contact__inputs grid">
+                        <div class="contact__content">
+                            <label for="" class="contact__label">Name</label>
+                            <input name="name" type="text" class="contact__input">
+                        </div>
+                        <div class="contact__content">
+                            <label for="" class="contact__label">Email</label>
+                            <input name="email" type="email" class="contact__input">
+                        </div>
+                    </div>
+                    <div class="contact__content">
+                        <label for="contact-subject" class="contact__label">Subject</label>
+                        <input id="contact-subject" name="subject" type="text" class="contact__input" placeholder="e.g. Job opportunity, question about a project">
+                    </div>
+                    <div class="contact__content">
+                        <label for="contact-message" class="contact__label">Message</label>
+                        <textarea id="contact-message" cols="0" rows="7" class="contact__input" name="message"></textarea>
+                    </div>
+
+                    <div>
+                        <button type="submit" class="button button--flex">
+                            Send Message
+                            <i class="uil uil-message button__icon"></i>
+                        </button>
+
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer">
+        <div class="footer__bg">
+            <div class="footer__container container grid">
+                <div>
+                    <h1 class="footer__title">Suhaib</h1>
+                    <span class="footer__subtitle">Flutter developer · Projects &amp; skills</span>
+                </div>
+
+                <ul class="footer__links">
+                    <li>
+                        <a href="#projects" class="footer__link">Projects</a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="footer__link">Contactme</a>
+                    </li>
+                </ul>
+
+                <div class="footer__socials">
+                    <a href="https://www.instagram.com/szzvx/"
+                        target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="Instagram">
+                        <i class="uil uil-instagram"></i>
+                    </a>
+
+                    <a href="https://github.com/Suhaib-55" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="GitHub">
+                        <i class="uil uil-github-alt"></i>
+                    </a>
+
+                    <a href="https://x.com/szszwx" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="X">
+                        <span class="icon-x" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span>
+                    </a>
+                </div>
+            </div>
+            <p class="footer__copy">&copy; 2026 Suhaib Al-Zahrani | All Rights Reserved</p>
+        </div>
+    </footer>
+
+
+    <!--==================== SCROLL TOP ====================-->
+    <div><a href="#" class="scrollup" id="scroll-up">
+            <i class="uil uil-arrow-up scrollup__icon"></i>
+        </a></div>
+
+    <!--==================== SWIPER JS ====================-->
+    <script src="/assets/js/swiper-bundle.min.js"></script>
+
+    <!--==================== MAIN JS ====================-->
+    <script src="assets/js/main.js"></script>
+
+    <!--=================== Animated text ===============-->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script>
+        var typed = new Typed(".auto-input", {
+            strings: [
+                "open to Flutter developer roles",
+                "showcasing apps in my Projects section",
+                "building reliable mobile apps with Flutter",
+                "using Firebase & Supabase for backends",
+                "consuming REST APIs in Flutter apps",
+                "always learning and improving",
+            ],
+            typeSpeed: 100,
+            backSpeed: 100,
+            loop: true,
+        });
+    </script>
+
+    <!--=================== Animate scroll js ===============-->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            offset: 120,
+            duration: 700,
+            easing: 'ease-out',
+            once: true
+        });
+    </script>
+
+</body>
+
+</html>
